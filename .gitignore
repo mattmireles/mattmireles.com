@@ -1,0 +1,5 @@
+.DS_Store
+site-archive-*/
+mirror*.log
+missing*.txt
+sitemap-urls.txt
